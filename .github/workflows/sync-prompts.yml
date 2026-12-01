@@ -2,8 +2,8 @@ name: Sync Prompt Templates
 
 on:
   schedule:
-    # 毎日 AM5:17 JST (= 前日 PM8:17 UTC) ※正時(0分)の混雑回避のため分をずらし
-    - cron: '17 20 * * *'
+    # 毎日 AM4:47 JST (= 前日 PM7:47 UTC) ※正時(0分)の混雑回避のため分をずらし
+    - cron: '47 19 * * *'
   workflow_dispatch:
     # 手動実行も可能
 
